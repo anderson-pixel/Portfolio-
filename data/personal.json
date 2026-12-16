@@ -1,47 +1,47 @@
 {
   "personal": {
-    "firstName": "Your",
-    "lastName": "Name",
-    "fullName": "Your Name",
-    "title": "Your Role",
-    "jobTitle": "Your Job Title",
-    "email": "your.email@example.com",
+    "firstName": "Anderson",
+    "lastName": "Pereira Braga",
+    "fullName": "Anderson Pereira Braga",
+    "title": "Data Analyst & BI / Systems Analysis Student",
+    "jobTitle": "Data Analyst & Business Intelligence",
+    "email": "anderson.ap133@gmail.com",
     "greeting": "Hi, my name is",
     "description": {
       "intro": "I build digital products using",
       "main": "modern technologies with real-world experience",
       "highlightedTech": {
-        "primary": "Your Primary Skill",
-        "secondary": "Your Secondary Skill"
+        "primary": "SQL & Python",
+        "secondary": "Power BI"
       }
     }
   },
   "about": {
     "paragraphs": [
-      "Short introduction about yourself and your experience (e.g. years of experience, type of work).",
-      "Describe your main technical strengths, tools, or frameworks you enjoy working with.",
-      "Mention what kind of problems you like solving or what makes you unique as a developer."
+      "Systems Analysis and Development student at Universidade Anhanguera (entering the 4th semester in February 2027) based in São Paulo, Brazil, focused on Data Analytics and Business Intelligence.",
+      "Experienced with SQL, Python, Pandas, Microsoft Excel (Power Query, PivotTables), Power BI (DAX), alongside Java, Android Studio (SQLite), TypeScript, and Vercel deployments.",
+      "I enjoy turning raw datasets into interactive dashboards and practical tools, with a strong background in multilingual workflows (C2 English and JLPT N3 Japanese)."
     ],
     "stats": [
       {
         "icon": "Smartphone",
-        "label": "Skill Area 1",
-        "sublabel": "Short description"
+        "label": "SQL & Data",
+        "sublabel": "Queries, cleaning & modeling"
       },
       {
         "icon": "Server",
-        "label": "Skill Area 2",
-        "sublabel": "Short description"
+        "label": "Power BI & BI",
+        "sublabel": "DAX, cohorts & dashboards"
       },
       {
         "icon": "Code",
-        "label": "Skill Area 3",
-        "sublabel": "Short description"
+        "label": "Python & Web",
+        "sublabel": "Pandas, scraping & apps"
       },
       {
         "icon": "Zap",
-        "label": "Skill Area 4",
-        "sublabel": "Short description"
+        "label": "Excel & Tools",
+        "sublabel": "Power Query, Git & Vercel"
       }
     ]
   },
@@ -52,7 +52,7 @@
   "contact": {
     "heading": "Get In Touch",
     "subheading": "Have a project, idea, or opportunity? Feel free to reach out.",
-    "email": "your.email@example.com",
+    "email": "anderson.ap133@gmail.com",
     "emailButtonText": "Email Me",
     "socialLinks": [
       {
@@ -64,7 +64,7 @@
       {
         "name": "GitHub",
         "icon": "Github",
-        "url": "https://github.com/yourusername",
+        "url": "https://github.com/anderson-pixel",
         "color": "hover:text-purple-500"
       }
     ]
@@ -88,17 +88,18 @@
     }
   },
   "metadata": {
-    "title": "Your Name | Your Role",
-    "description": "Brief SEO-friendly description about you and your work.",
+    "title": "Anderson Pereira Braga | Data Analyst & BI",
+    "description": "Data Analyst and Business Intelligence portfolio showcasing SQL, Python, Power BI, and web projects by Anderson Pereira Braga.",
     "keywords": [
-      "Your Name",
-      "Your Skill",
-      "Developer Portfolio",
-      "Web Developer",
-      "Software Engineer"
+      "Anderson Pereira Braga",
+      "Data Analyst",
+      "Business Intelligence",
+      "SQL",
+      "Python",
+      "Power BI"
     ],
     "openGraph": {
-      "title": "Your Name | Portfolio",
+      "title": "Anderson Pereira Braga | Portfolio",
       "description": "Showcasing projects, skills, and experience",
       "type": "website"
     }
@@ -108,3 +109,4 @@
     "showScrollToTop": true
   }
 }
+```[cite: 10]
