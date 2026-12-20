@@ -33,7 +33,7 @@ export const projectsData: Project[] = [
     image: "/images/vid2.mp4",
     imageAlt: "Project 2 preview video",
     video: "/images/vid2.mp4",
-    githubUrl: "https://github.com/anderson-pixel/pre-o_de_viagens",
+    githubUrl: "https://github.com/anderson-pixel/custo_de_viagens",
     tags: ["Excel", "Dashboard"],
     gradient: "from-cyan-500 to-blue-500"
   },
