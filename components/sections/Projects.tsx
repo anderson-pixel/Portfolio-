@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import { motion } from 'framer-motion'
-import { ExternalLink, Code } from 'lucide-react'
+import { ExternalLink, Github, Code } from 'lucide-react'
 import { projectsData } from '@/data/projects'
 import { personalInfo } from '@/data/personal'
 
@@ -47,16 +47,29 @@ export default function Projects() {
                   whileHover={{ y: -8 }}
                   className="group relative bg-white dark:bg-white/5 rounded-2xl overflow-hidden border border-gray-200 dark:border-white/10 hover:border-cyan-500/50 transition-all duration-300 backdrop-blur-sm shadow-sm hover:shadow-xl"
                 >
-                  {/* Project Image */}
+                  {/* Project Image/Video */}
                   <div className="relative aspect-[4/3] overflow-hidden bg-gray-100 dark:bg-slate-900">
-                    <img
-                      src={project.image}
-                      alt={project.imageAlt}
-                      className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
-                      onError={(e) => {
-                        e.currentTarget.style.display = 'none'
-                      }}
-                    />
+                    {project.video ? (
+                      <video
+                        src={project.video}
+                        poster={project.image}
+                        autoPlay
+                        muted
+                        loop
+                        playsInline
+                        preload="metadata"
+                        className="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                      />
+                    ) : (
+                      <img
+                        src={project.image}
+                        alt={project.imageAlt}
+                        className="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                        onError={(e) => {
+                          e.currentTarget.style.display = 'none'
+                        }}
+                      />
+                    )}
 
                     {/* Fallback */}
                     <div
@@ -66,7 +79,7 @@ export default function Projects() {
                     </div>
 
                     {/* Overlay */}
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-60 group-hover:opacity-40 transition-opacity" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-60 group-hover:opacity-40 transition-opacity pointer-events-none" />
                   </div>
 
                   {/* Content */}
@@ -103,7 +116,7 @@ export default function Projects() {
                         }
                         className="mt-3 text-sm font-medium text-cyan-500 hover:text-cyan-600 transition"
                       >
-                        {isExpanded ? 'Show less' : 'Read more'}
+                        {isExpanded ? 'Ver menos' : 'Ver mais'}
                       </button>
                     )}
 
@@ -119,17 +132,30 @@ export default function Projects() {
                       ))}
                     </div>
 
-                    {/* Live Link */}
-                    {project.liveUrl && (
-                      <a
-                        href={project.liveUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 text-cyan-500 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors text-sm font-medium"
-                      >
-                        View Project <ExternalLink className="w-4 h-4" />
-                      </a>
-                    )}
+                    {/* Links */}
+                    <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+                      {project.liveUrl && (
+                        <a
+                          href={project.liveUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-2 text-cyan-500 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors text-sm font-medium"
+                        >
+                          Ver Projeto <ExternalLink className="w-4 h-4" />
+                        </a>
+                      )}
+
+                      {project.githubUrl && (
+                        <a
+                          href={project.githubUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-2 text-cyan-500 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors text-sm font-medium"
+                        >
+                          Código <Github className="w-4 h-4" />
+                        </a>
+                      )}
+                    </div>
                   </div>
                 </motion.div>
               )

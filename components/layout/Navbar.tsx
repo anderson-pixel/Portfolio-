@@ -24,14 +24,14 @@ export default function Navbar() {
         <div className="hidden md:flex items-center gap-8">
           {navigation.items.map((item, i) => (
             <motion.a
-              key={item}
-              href={`#${item.toLowerCase()}`}
+              key={item.href}
+              href={item.href}
               initial={{ opacity: 0, y: -20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: i * 0.1 }}
               className="hover:text-cyan-500 dark:hover:text-cyan-400 transition-colors relative group"
             >
-              {item}
+              {item.label}
               <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-cyan-500 to-blue-500 group-hover:w-full transition-all duration-300" />
             </motion.a>
           ))}
@@ -60,12 +60,12 @@ export default function Navbar() {
           <div className="px-6 py-4 flex flex-col gap-4">
             {navigation.items.map((item) => (
               <a
-                key={item}
-                href={`#${item.toLowerCase()}`}
+                key={item.href}
+                href={item.href}
                 className="text-gray-600 dark:text-gray-400 hover:text-cyan-500 dark:hover:text-cyan-400 transition-colors"
                 onClick={closeMobileMenu}
               >
-                {item}
+                {item.label}
               </a>
             ))}
             {/* Theme Toggle in Mobile Menu */}
@@ -79,12 +79,12 @@ export default function Navbar() {
               {darkMode ? (
                 <>
                   <Sun className="w-5 h-5 text-yellow-400" />
-                  <span>Light Mode</span>
+                  <span>Modo claro</span>
                 </>
               ) : (
                 <>
                   <Moon className="w-5 h-5 text-gray-700" />
-                  <span>Dark Mode</span>
+                  <span>Modo escuro</span>
                 </>
               )}
             </button>

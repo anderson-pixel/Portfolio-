@@ -4,6 +4,7 @@ export interface Project {
   description: string[]
   image: string
   imageAlt: string
+  video?: string
   liveUrl?: string
   githubUrl?: string
   tags: string[]
@@ -13,51 +14,41 @@ export interface Project {
 export const projectsData: Project[] = [
   {
     id: 1,
-    title: "Project 1 – Your Main Project",
+    title: "Dashboard de Vendas: Receita, Lucro e Tendências",
     description: [
-      "Briefly describe what this project is about",
-      "Mention the problem it solves or the goal of the project",
-      "Highlight the main features or technical challenges",
-      "Explain what makes this project interesting or unique"
     ],
-    image: "/images/project.jpg",
-    imageAlt: "Project 1 preview image",
-    liveUrl: "https://your-live-demo.com",
-    githubUrl: "https://github.com/yourusername/project-1",
-    tags: ["Your Tech", "Your Stack", "Feature 1", "Feature 2"],
+    image: "/images/vid1.mp4",
+    imageAlt: "Project 1 preview video",
+    video: "/images/vid1.mp4",
+    githubUrl: "https://github.com/anderson-pixel/dashboard-vendas-powerbi-sql",
+    tags: ["Dashboard", "Power BI", "SQL", "Dax"],
     gradient: "from-emerald-500 to-cyan-500"
   },
 
   {
     id: 2,
-    title: "Project 2 – Secondary Project",
+    title: "Gestão de Viagens por Destino e Ano",
     description: [
-      "Short explanation of the project",
-      "What technologies were used",
-      "What you learned while building it",
-      "How it was deployed or used"
     ],
-    image: "/images/project.jpg",
-    imageAlt: "Project 2 preview image",
-    liveUrl: "https://your-live-demo.com",
-    githubUrl: "https://github.com/yourusername/project-2",
-    tags: ["Frontend", "Backend", "API", "Deployment"],
+    image: "/images/vid2.mp4",
+    imageAlt: "Project 2 preview video",
+    video: "/images/vid2.mp4",
+    githubUrl: "https://github.com/anderson-pixel/pre-o_de_viagens",
+    tags: ["Excel", "Dashboard"],
     gradient: "from-cyan-500 to-blue-500"
   },
 
   {
     id: 3,
-    title: "Project 3 – Side or Learning Project",
+    title: "Análise Salarial de Programadores Brasileiros 2021-2026",
     description: [
-      "Describe the idea behind this project",
-      "Mention any experiments or learning goals",
-      "Explain the core functionality",
-      "Share how this project helped you grow as a developer"
     ],
-    image: "/images/project.jpg",
-    imageAlt: "Project 3 preview image",
-    githubUrl: "https://github.com/yourusername/project-3",
-    tags: ["Side Project", "Learning", "Experiment"],
+    image: "/images/vid3.mp4",
+    imageAlt: "Project 3 preview video",
+    video: "/images/vid3.mp4",
+    liveUrl: "https://tech-salary-insights-three.vercel.app/",
+    githubUrl: "https://github.com/anderson-pixel/Tech-Salary-Insights",
+    tags: ["Análise de Dados", "Visualização, Dashboard", "IA"],
     gradient: "from-pink-500 to-rose-500"
   }
 ]

@@ -22,8 +22,8 @@ export default function About() {
           viewport={{ once: true }}
         >
           <h2 className="text-4xl md:text-6xl font-bold mb-16 text-center">
-            <span>About </span>
-            <span className="text-cyan-500">Me</span>
+            <span>Sobre </span>
+            <span className="text-cyan-500">Mim</span>
           </h2>
 
           <div className="grid md:grid-cols-2 gap-12 mb-16">
@@ -59,4 +59,3 @@ export default function About() {
     </section>
   )
 }
-

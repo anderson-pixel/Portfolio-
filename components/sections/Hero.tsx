@@ -48,18 +48,16 @@ export default function Hero() {
             </span>
           </h1>
 
-          <h2 className="text-3xl md:text-5xl font-bold mb-6">
-            {personal.title}
-          </h2>
+          <motion.p
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ delay: 0.35 }}
+            className="text-xl md:text-2xl text-gray-600 dark:text-gray-300"
+          >
+            {personal.jobTitle}
+          </motion.p>
 
-          <p className="text-gray-600 dark:text-gray-400 text-lg md:text-xl max-w-3xl mx-auto mb-4">
-            {personal.description.intro}
-          </p>
-          <p className="text-gray-600 dark:text-gray-400 text-lg md:text-xl max-w-3xl mx-auto mb-12">
-            <span className="text-cyan-500 font-semibold">{personal.description.highlightedTech.primary}</span> & <span className="text-blue-500 font-semibold">{personal.description.highlightedTech.secondary}</span> {personal.description.main.replace(new RegExp(personal.description.highlightedTech.primary, 'gi'), '').replace(new RegExp(personal.description.highlightedTech.secondary, 'gi'), '').trim()}
-          </p>
-
-          <div className="flex flex-wrap gap-4 justify-center">
+          <div className="flex flex-wrap gap-4 justify-center mt-12">
             <motion.a
               href={cta.primary.href}
               whileHover={{ scale: 1.05 }}
