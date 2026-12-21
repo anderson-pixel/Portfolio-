@@ -1,14 +1,14 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Smartphone, Server, Code, Zap } from 'lucide-react'
+import { Database, ChartNoAxesColumn, Code, FileSpreadsheet } from 'lucide-react'
 import { personalInfo } from '@/data/personal'
 
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
-  Smartphone,
-  Server,
+  Database,
+  ChartNoAxesColumn,
   Code,
-  Zap,
+  FileSpreadsheet,
 }
 
 export default function About() {

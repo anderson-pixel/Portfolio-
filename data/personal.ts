@@ -79,12 +79,12 @@ export const personalInfo: PersonalData = {
     ],
     stats: [
       {
-        icon: 'Smartphone',
+        icon: 'Database',
         label: 'SQL & Dados',
         sublabel: 'Consultas, limpeza e modelagem',
       },
       {
-        icon: 'Server',
+        icon: 'ChartNoAxesColumn',
         label: 'Power BI',
         sublabel: 'DAX, coortes e painéis',
       },
@@ -94,7 +94,7 @@ export const personalInfo: PersonalData = {
         sublabel: 'Pandas, Numpy, scraping',
       },
       {
-        icon: 'Zap',
+        icon: 'FileSpreadsheet',
         label: 'Excel',
         sublabel: 'Analise, Organização, Calculos',
       },
